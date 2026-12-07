@@ -33,6 +33,7 @@ spinoza-perspective/
 ├── README.md                              # 英文说明文档
 ├── README_CN.md                           # 中文说明文档
 ├── LICENSE                                # MIT 开源协议
+├── assets/                                # README 作者小头像与中文版折叠微信二维码
 └── references/
     ├── core-arguments-and-objections.md   # 核心证明、最强反驳、接受史与 17 世纪局限
     ├── ethics-architecture.md             # 《伦理学》I–V 架构 + 拉丁/英/贺麟三语术语表
@@ -81,6 +82,33 @@ git clone https://github.com/izeeternal9911/spinoza-perspective.git ~/.claude/sk
 - **硬核挑刺**：「斯宾诺莎是怎么证明实体只有一个的？我凭什么必须接受他开头的定义？」
 - **决定论与追责**：「既然没有自由意志，赞扬、惩罚和法律追责还有什么意义？」
 - **文本归属辨析**：「《形而上学思想》第二部第 12 章里为意志自由辩护，说明斯宾诺莎早期相信自由意志吗？」
+
+---
+
+## 作者与合作交流
+
+<table>
+  <tr>
+    <td width="116" align="center" valign="top">
+      <img src="./assets/avatar.jpg" width="96" alt="Yize Guo" />
+    </td>
+    <td valign="top">
+      <strong>Yize Guo（Carl）</strong><br />
+      新西兰<strong>梅西大学（Massey University）</strong>建筑环境学院（School of Built Environment）博士生 · <strong>悉尼大学</strong>项目管理硕士<br /><br />
+      博士阶段聚焦装配式/模块化建筑工人的健康安全与职场社会心理暴露（psychosocial work exposures），擅长系统性证据综合（曾筛选 2,786 篇文献并编码 160 项研究）、R/Python 可复现工作流，以及哲学与科研向 AI Agent Skill 蒸馏与设计。<br /><br />
+      <strong>代表论文：</strong> Guo et al. (2026), <em>Mapping psychosocial work exposures across construction: A multilevel evidence gap map with implications for offsite construction</em>, <em>Frontiers in Built Environment</em>, 12. <a href="https://doi.org/10.3389/fbuil.2026.1868534">DOI: 10.3389/fbuil.2026.1868534</a><br /><br />
+      <strong>欢迎交流与合作：</strong> AI Agent Skill / 科研工作流共创、系统综述与证据图谱、建筑环境与社会心理交叉研究，以及中英双语科研/申博辅导。<br />
+      <strong>学术邮箱：</strong> <a href="mailto:yguo4@massey.ac.nz">yguo4@massey.ac.nz</a> · <a href="https://github.com/izeeternal9911">GitHub (@izeeternal9911)</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>点击展开微信二维码（添加请注明来意，如 GitHub / 合作交流）</summary>
+<br />
+<img src="./assets/wechat-qr.jpg" width="210" alt="WeChat QR Code (Carl)" />
+<p><em>添加好友时请务必备注来意（例如「GitHub 斯宾诺莎 Skill / 合作交流」），感谢！</em></p>
+</details>
 
 ---
 

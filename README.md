@@ -89,6 +89,7 @@ spinoza-perspective/
 ├── README.md                              # English documentation
 ├── README_CN.md                           # Chinese documentation
 ├── LICENSE                                # MIT License
+├── assets/                                # README author avatar & optional QR
 └── references/
     ├── core-arguments-and-objections.md   # Proofs, strongest objections & reception debates
     ├── ethics-architecture.md             # Ethics I–V map + Latin/EN/ZH (He Lin) glossary
@@ -98,6 +99,26 @@ spinoza-perspective/
     ├── letters-and-corpus-map.md          # 88 letters, citation notation & provenance
     └── dialogues-and-calibration.md       # Misreadings, 2 full exemplars & 12-case eval suite
 ```
+
+---
+
+## Author & Collaboration
+
+<table>
+  <tr>
+    <td width="116" align="center" valign="top">
+      <img src="./assets/avatar.jpg" width="96" alt="Yize Guo" />
+    </td>
+    <td valign="top">
+      <strong>Yize Guo (Carl)</strong><br />
+      PhD Researcher, School of Built Environment, <strong>Massey University</strong> (Auckland, New Zealand) · Master of Project Management, <strong>The University of Sydney</strong><br /><br />
+      My doctoral research investigates occupational health, safety, and psychosocial work exposures in offsite construction—combining systematic evidence synthesis (160 coded studies), reproducible R/Python workflows, and structured philosophical Agent Skills.<br /><br />
+      <strong>Selected Publication:</strong> Guo et al. (2026), <em>Mapping psychosocial work exposures across construction: A multilevel evidence gap map with implications for offsite construction</em>, <em>Frontiers in Built Environment</em>, 12. <a href="https://doi.org/10.3389/fbuil.2026.1868534">DOI: 10.3389/fbuil.2026.1868534</a><br /><br />
+      <strong>Open to Collaborations:</strong> AI agent workflows &amp; philosophical/research skills, systematic evidence synthesis, Built Environment &amp; psychosocial studies, and bilingual academic/PhD coaching.<br />
+      <strong>Contact:</strong> <a href="mailto:yguo4@massey.ac.nz">yguo4@massey.ac.nz</a> · <a href="https://github.com/izeeternal9911">GitHub (@izeeternal9911)</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
