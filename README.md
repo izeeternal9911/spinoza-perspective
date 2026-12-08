@@ -10,6 +10,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Spinoza Corpus](https://img.shields.io/badge/Corpus-6_Works_%2B_88_Letters-purple.svg)](#corpus-coverage)
 
+<p align="center">
+  <img src="./assets/demo-comic-en.jpg" alt="A conversation with Spinoza on peer envy, understanding, and fair competition" width="100%" />
+</p>
+<p align="center">
+  <em>Talk to Spinoza about real life—peer envy (<code>E3p55s</code>), why insight is a seed rather than a switch (<code>E4p7</code>, <code>E4p14</code>), fair competition (<code>E4p72</code>), heartbreak, anxiety, and how institutions really work.</em>
+</p>
+
 ---
 
 ## Why This Skill Exists
@@ -89,7 +96,7 @@ spinoza-perspective/
 ├── README.md                              # English documentation
 ├── README_CN.md                           # Chinese documentation
 ├── LICENSE                                # MIT License
-├── assets/                                # README author avatar & optional QR
+├── assets/                                # README dialogue comic, author avatar & optional QR
 └── references/
     ├── core-arguments-and-objections.md   # Proofs, strongest objections & reception debates
     ├── ethics-architecture.md             # Ethics I–V map + Latin/EN/ZH (He Lin) glossary

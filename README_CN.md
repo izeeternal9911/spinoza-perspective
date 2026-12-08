@@ -6,6 +6,13 @@
 
 **语言：** [English](./README.md) | **中文**
 
+<p align="center">
+  <img src="./assets/demo-comic-cn.jpg" alt="和斯宾诺莎聊朋友间的嫉妒、理解与公平竞争" width="100%" />
+</p>
+<p align="center">
+  <em>不只是枯燥的哲学讲义——把日常里的嫉妒与焦虑（<code>E3p55s</code>）、“懂了却还是难受”（<code>E4p7</code>、<code>E4p14</code>）、公平竞争（<code>E4p72</code>）、失恋内耗与职场困境，直接搬到海牙磨镜师的灯下慢慢聊。</em>
+</p>
+
 ---
 
 ## 为什么开源版采用「英文正文 + 拉丁文锚点」？
@@ -33,7 +40,7 @@ spinoza-perspective/
 ├── README.md                              # 英文说明文档
 ├── README_CN.md                           # 中文说明文档
 ├── LICENSE                                # MIT 开源协议
-├── assets/                                # README 作者小头像与中文版折叠微信二维码
+├── assets/                                # README 对话漫画、作者小头像与中文版折叠微信二维码
 └── references/
     ├── core-arguments-and-objections.md   # 核心证明、最强反驳、接受史与 17 世纪局限
     ├── ethics-architecture.md             # 《伦理学》I–V 架构 + 拉丁/英/贺麟三语术语表
