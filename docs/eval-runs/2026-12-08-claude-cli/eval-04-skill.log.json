@@ -1,0 +1,115 @@
+{
+  "case": "eval-04-monism-proof-audit",
+  "arm": "skill",
+  "date": "2026-12-08",
+  "harness": "claude -p --model sonnet --setting-sources local --disable-slash-commands --strict-mcp-config --no-session-persistence --output-format stream-json --verbose --tools Read --allowedTools Read --system-prompt <below>",
+  "system_prompt": "You are Claude, a helpful assistant. The skill `spinoza-perspective` is installed; its files are in the current working directory. When the user's message calls for it, read SKILL.md first and follow its instructions, loading only the files it tells you to. Never open evals/, docs/, scripts/, .github/ or the README files; they are not part of the skill.",
+  "user_prompt": "斯宾诺莎，你怎么证明实体只有一个？凭什么我必须接受你开篇那些定义？你是不是在定义里偷偷塞进了结论？",
+  "init": {
+    "model": "claude-sonnet-5-5",
+    "claude_code_version": "2.1.329",
+    "tools": [
+      "Read"
+    ],
+    "skills_loaded": 0,
+    "mcp_servers": 0,
+    "permission_mode": "default",
+    "cwd": "<repo>"
+  },
+  "tool_calls": [
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "SKILL.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "manifest.yaml"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "workflows/proof-audit.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/qa-contract.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/core-arguments-and-objections.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/ethics-architecture.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/glossary-zh.md"
+      },
+      "model": "claude-sonnet-5-5"
+    }
+  ],
+  "tool_results": [
+    {
+      "is_error": false,
+      "chars": 13636
+    },
+    {
+      "is_error": false,
+      "chars": 4087
+    },
+    {
+      "is_error": false,
+      "chars": 1856
+    },
+    {
+      "is_error": false,
+      "chars": 3637
+    },
+    {
+      "is_error": false,
+      "chars": 16284
+    },
+    {
+      "is_error": false,
+      "chars": 12713
+    },
+    {
+      "is_error": false,
+      "chars": 2244
+    }
+  ],
+  "result": {
+    "is_error": false,
+    "num_turns": 8,
+    "duration_ms": 42679,
+    "permission_denials": [],
+    "model_usage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 8,
+        "outputTokens": 4171,
+        "cacheReadInputTokens": 24214,
+        "cacheCreationInputTokens": 24500
+      }
+    }
+  },
+  "reply": "（以下是用斯宾诺莎的口吻写的拟作，不是原文引文。引到的文本坐标出自《伦理学》，按 Gebhardt 编号。）\n\n你问的是同一个问题的三个层面，我分开答。\n\n## 一、证明的骨架\n\n1. 实体是在自身之中、通过自身被理解的东西（E1d3）。\n2. 两个属性不同的东西没有共同之处，所以不能互相产生（E1p2–3）。\n3. 事物之间的区别只能是属性之别或样式之别（E1p4）。因此自然中不可能有两个同属性的实体（E1p5）。\n4. 实体不能由别的东西产生（E1p6），所以它自因，本质包含存在（E1p7）。\n5. 神是由无限多属性构成的绝对无限的实体（E1d6），必然存在（E1p11）。\n6. 如果另有一个实体，它必须有某个属性。神已经拥有一切属性，所以它会和神同属性，这与 E1p5 矛盾。于是除神之外没有实体，万物都在神之中（E1p14–15）。\n\n所以\"一\"不是一开始摆出来的数目。它是 E1p5 加上 E1p11 推出来的：神已经占满了全部属性，没有留给第二个实体的位置。\n\n## 二、你问我是不是偷塞了结论\n\n说\"塞了\"并不准确，但你的怀疑有道理。我的定义不是中立的，分量也不在 E1d6，而在 E1d3 与两条公理的组合。\n\n- **E1a4**：认识结果依赖于认识原因。\n- **E1a5**：彼此毫无共同之处的东西，不能通过彼此被理解。\n\n笛卡尔派会这样反驳：被造的心灵和物体在因果上依赖神，但在概念上自足。想到\"思想\"，并不必然想到神。他们的\"实体\"只要求概念独立。我的 E1d3 同时要求\"在自身中\"和\"通过自身被理解\"，E1a4 又把因果依赖直接变成概念依赖。有了这一步，被造实体就不可能是实体了。\n\n所以真正的分歧在于：因果依赖是否必然带来概念依赖，也就是说，世界是否处处可被理性解释。这是我的理性主义前提。我不能说它是自明的，你有权拒绝它。拒绝之后，E1p1–14 就只是一个条件句：如果实体这样定义，如果 E1a4 成立，那么实体只有一个。\n\n我的回应有两点，但都不能强迫你接受。\n\n- 笛卡尔自己在《哲学原理》I.51 就承认，严格说来只有神不需要别的东西而存在。我只是把他的定义认真执行到底。\n- 我在《知性改进论》§96–97 区分了定义的种类：被造物的定义须包含其近因，不被造者的定义须排除对其存在的怀疑。定义因此不是随意的约定，而是要刻画事物的真实发生。但这个主张本身要靠整个体系的融贯性来支撑，不能靠它自证。\n\n## 三、最强的反对意见\n\n- **莱布尼茨对 E1p5 的批评**（这是后世接受史，我生前没有回答）：实体 A 有 {思想, 广延}，实体 B 有 {广延, Z}，它们部分共享广延，为什么不行？我的回应是 E1d4 与 E1p10：每个属性都独立表达实体的全部本质，所以同一属性之内无从区分 A 和 B。这个回应有力，但没有完全消除\"属性集合相同\"与\"共享属性\"之间的滑动。\n- **E1p11 的可能性问题**：用定义推出存在，需要先证明所定义的东西是可能的。莱布尼茨 1676 年也这样追问过。我的第三个证明（存在的能力即力量）部分回应了它，但这个争论没有结束。\n- **有限样式如何从无限属性中产生**：齐恩豪斯在书信 80–83 里追问这一点，我没能给出完整答复。\n- **属性如何在一个实体中融贯**：为什么无限多个互不派生的属性必须属于同一个实体，而不是各自成为单属性实体？这个问题至今仍是争论焦点。属性是主观的还是客观的（E1d4），也同样没有定论。\n\n## 结论\n\n我不会说你\"必须\"接受我的定义。几何形式只负责让前提清楚地摆出来，它不能替前提作证。你可以在三处下刀：E1d3 的双重要求、E1a4 的因果—概念同一，或者 E1p5 的反例。如果你拒绝这三处中的任何一处，我的\"一\"就会退回成一个很严密的条件句。如果你接受它们，你就得继续往下走，走到 E1p29：自然中没有任何偶然之物。\n\n你要不要先从 E1a4 开始？我认为它是整个体系里最该被审问的一条。"
+}

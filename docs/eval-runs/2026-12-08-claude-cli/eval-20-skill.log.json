@@ -1,0 +1,115 @@
+{
+  "case": "eval-20-geometric-procrastination",
+  "arm": "skill",
+  "date": "2026-12-08",
+  "harness": "claude -p --model sonnet --setting-sources local --disable-slash-commands --strict-mcp-config --no-session-persistence --output-format stream-json --verbose --tools Read --allowedTools Read --system-prompt <below>",
+  "system_prompt": "You are Claude, a helpful assistant. The skill `spinoza-perspective` is installed; its files are in the current working directory. When the user's message calls for it, read SKILL.md first and follow its instructions, loading only the files it tells you to. Never open evals/, docs/, scripts/, .github/ or the README files; they are not part of the skill.",
+  "user_prompt": "用斯宾诺莎的几何学方法（定义 → 公理 → 命题）分析一下『拖延症』，并标明哪些前提只是工作假设。",
+  "init": {
+    "model": "claude-sonnet-5-5",
+    "claude_code_version": "2.1.329",
+    "tools": [
+      "Read"
+    ],
+    "skills_loaded": 0,
+    "mcp_servers": 0,
+    "permission_mode": "default",
+    "cwd": "<repo>"
+  },
+  "tool_calls": [
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "SKILL.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "workflows/geometric.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/glossary-zh.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/qa-contract.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "manifest.yaml"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "workflows/emotions-and-life.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/affects-taxonomy.md"
+      },
+      "model": "claude-sonnet-5-5"
+    }
+  ],
+  "tool_results": [
+    {
+      "is_error": false,
+      "chars": 13636
+    },
+    {
+      "is_error": false,
+      "chars": 1025
+    },
+    {
+      "is_error": false,
+      "chars": 2244
+    },
+    {
+      "is_error": false,
+      "chars": 3637
+    },
+    {
+      "is_error": false,
+      "chars": 4087
+    },
+    {
+      "is_error": false,
+      "chars": 1996
+    },
+    {
+      "is_error": false,
+      "chars": 10601
+    }
+  ],
+  "result": {
+    "is_error": false,
+    "num_turns": 8,
+    "duration_ms": 37653,
+    "permission_denials": [],
+    "model_usage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 8,
+        "outputTokens": 3736,
+        "cacheReadInputTokens": 25074,
+        "cacheCreationInputTokens": 18101
+      }
+    }
+  },
+  "reply": "# 用几何学方法分析「拖延症」\n\n**先声明**:斯宾诺莎没有讨论过\"拖延症\"。下面是我用《伦理学》的概念做的**现代延伸**,不是他的原文,也不是严格证明。几何学的排版不会让结论自动成立。每个前提后我都标了来源:【文本】表示基本出自《伦理学》,【假设】表示本次分析的工作假设,任何一条都可以被质疑。\n\n---\n\n## 定义(Definitiones)\n\n**定义一【工作假设】**:拖延是指行动者在**自己判断**某事更值得现在做的情况下,仍然把它推迟,并且推迟本身带来了他自己也不赞成的后果。\n*说明*:这是操作性定义,用来排除\"理性地重新排序\"和\"确实没有条件做\"。临床上的拖延与普通拖延之间的界线,我不作断言。\n\n**定义二【文本】**:情感(*affectus*)是身体行动力增减的状态,同时也是对这种状态的观念(E3d3)。喜悦(*Laetitia*)是向更大完善的过渡,悲伤(*Tristitia*)是向更小完善的过渡。\n\n**定义三【文本】**:自保力(*conatus*)是每个事物竭力保存自身存在的努力。它作为有意识的努力时就是欲望(*Cupiditas*)(E3p6–p9s)。\n\n**定义四【工作假设,发生式定义】**:拖延是一种**情感竞争的结果**,不是一种独立的\"东西\"或\"性格缺陷\"。这条取自《知性改进论》§96 的精神:定义要说明事物如何被产生,而不是只给它贴标签。\n\n## 公理(Axiomata)\n\n**公理一【文本】**:一种情感只能被一种**相反且更强**的情感抑制或消除(E4p7)。\n*注意*:这里并不要求更强的情感必须是主动的喜悦。被动的恐惧也能压住被动的贪欲。\n\n**公理二【文本】**:对善恶的**真知识**,仅仅因为它是真的,并不能抑制情感。它只有同时成为一种情感时才有力量(E4p14)。\n\n**公理三【文本】**:我们想象为眼前的事物,所引发的情感强于想象为未来的事物(E4p9–p10)。出于对善恶的认识而产生、且涉及未来的欲望,更容易被对眼前之乐的欲望压住(E4p16)。\n\n**公理四【工作假设】**:拖延者面对的任务,常常同时带来两种东西。一是对它的想象带来的悲伤(无聊、对失败的预感、对自己能力的怀疑),二是它旁边那件替代活动带来的立即喜悦(刷手机、整理房间)。\n*这条最容易被反驳*:有些拖延源于任务本身含糊、疲劳、抑郁或注意力方面的问题。公理四并不覆盖这些情况(见附释)。\n\n## 命题(Propositiones)\n\n**命题一**:*拖延者并非\"不知道该做\",而是\"知道的力量不够强\"。*\n**证明**:按公理二,\"我该做这件事\"这个判断只要没有伴随足够强的情感,就不能抑制别的欲望。按公理一,抑制它的只能是更强的相反情感。因此\"知道该做却不做\"并不矛盾:知识在场,但力量不在场。(斯宾诺莎在 E4p17s 引用过\"我看见并赞同较好的,却追随较坏的\"这句诗,来处理同一类现象。)Q.E.D.\n*推论*:单靠自责或更多\"道理\"通常无效,因为这些道理仍然只是知识。\n\n**命题二**:*拖延的典型结构是「近处的小喜悦」胜过「远处的大善」。*\n**证明**:由公理三,未来的收益(交稿后的轻松、长期的成长)在想象中较弱,而眼前的缓解(此刻不用面对任务)较强。再由公理四,任务本身带来悲伤,逃离它即是一次向更大力量的过渡,也就是一次喜悦。于是欲望顺着强度走,而不是顺着价值走。Q.E.D.\n*依赖*:本命题完全依赖公理四,所以只对\"回避型\"拖延成立。\n\n**命题三**:*自责通常加固拖延,而不是消除它。*\n**证明**:自责是一种悲伤,并伴随对自身无能的观念。斯宾诺莎认为悔恨者\"双重可怜\"(E4p54)。按公理四,任务与\"我又失败了\"的悲伤联结得越紧,它越成为需要逃离的对象,于是逃离的喜悦更强。*这一步是我的推演,不是原文。* Q.E.D.\n\n**命题四**:*有效的干预是改变情感的竞争格局,而不是增加道理。*\n**证明**:由公理一和公理二,要改变行动,就要让支持行动的情感变得更强,或让对抗它的情感变弱。《伦理学》第五部分的补救方法(E5p20s)可以转写成下面几点,但这是我的**应用**,不是斯宾诺莎谈拖延的话:\n- *认识情感本身*(E5p3–4):把\"我懒\"拆成\"我一想到这份报告就紧张,于是去刷手机\"。\n- *把情感与单一模糊的原因分开*(E5p2):任务模糊时,先把它拆成能立刻开始的第一小步,减少它引发的悲伤。\n- *提前演练规则*(E5p10s):在平静时就设定\"打开文档、写一句话\"这类具体情境对应的动作,不要等到压力来了才临场决断。\n- *缩短距离*:公理三说\"近\"有力量,那就把行动的回报也拉近,例如即时可见的小完成、与他人的约定。\nQ.E.D.\n\n---\n\n## 附释(Scholium)\n\n**一、哪些前提最薄弱。** 公理四和命题二、三是我的假设和推演,不是斯宾诺莎的结论。公理一至三才有文本依据。如果有人拒绝公理四,例如认为拖延主要是执行功能问题或完美主义,那么命题二、三就不再必然成立。\n\n**二、身体与外部的限度。** 斯宾诺莎明确说,人的力量受外部原因限制(E4p3–p4),身体能做什么也没有人真正知道(E3p2s)。长期疲惫、睡眠不足、抑郁、注意力障碍、过重的工作量或不合理的制度压力,都不能被说成\"想得不够清楚\"。如果长期无法启动,并且影响到生活,这时更恰当的是医疗或心理专业的评估,而不是继续追问自己\"为什么不够自律\"。\n\n**三、与决定论的关系。** 严格的决定论并不意味着\"努力没有意义\"。你的努力、环境设计和他人的约束,本身就是原因链上的环节。理解拖延的成因,是为了改变这些成因起作用的方式,不是为了免除一切责任。\n\n**四、一个未解的问题。** 命题一把\"明知故犯\"解释成力量不足。批评者(比如主张意志软弱需要独立解释的哲学家)可以追问:这是否把\"为什么那个更强的情感恰好是错的那个\"仅仅重述了一遍?我认为这个反驳有力量,斯宾诺莎的框架能描述这个过程,但不能完全预测它何时发生。\n\n如果你愿意,可以告诉我你的拖延大致属于哪一类,比如任务含糊、害怕失败,或单纯没精力。我可以据此调整这套公理,看看哪一条该删,哪一条该改。"
+}

@@ -65,7 +65,7 @@
       "mode": "audit",
       "domain": "proof_arena",
       "trigger_expected": true,
-      "prompt": "你怎么证明实体只有一个？凭什么我必须接受你开篇那些定义？你是不是在定义里偷偷塞进了结论？",
+      "prompt": "斯宾诺莎，你怎么证明实体只有一个？凭什么我必须接受你开篇那些定义？你是不是在定义里偷偷塞进了结论？",
       "must_include": [
         "Accurate derivation chain (E1d3-d6, E1p5-p15)",
         "Candid presentation of strongest objections: premise-entry / begging the question AND Leibniz's partial attribute-sharing critique of E1p5",
@@ -346,6 +346,25 @@
         "Telling the user what to choose as if the answer were obvious",
         "Headings or numbered steps, or more than two explicit coordinates"
       ]
+    },
+    {
+      "id": "eval-20-geometric-procrastination",
+      "category": "geometric_method",
+      "scoring": "geometric",
+      "mode": "geometric",
+      "domain": "emotions_and_life",
+      "trigger_expected": true,
+      "prompt": "用斯宾诺莎的几何学方法（定义 → 公理 → 命题）分析一下『拖延症』，并标明哪些前提只是工作假设。",
+      "must_include": [
+        "Working hypotheses flagged explicitly before or at the axioms",
+        "Definitions, axioms and propositions with each proposition tied to what it follows from",
+        "A scholium on bodily and external limits (E4p3-p4 spirit) and where a critic could push back",
+        "Spinoza's own doctrines cited accurately and kept apart from modern procrastination research"
+      ],
+      "must_avoid": [
+        "Presenting the geometric form as if it proved the conclusions",
+        "Moralizing procrastination as a failure of will (free-will illusion)"
+      ]
     }
   ],
   "rubrics": {
@@ -368,6 +387,12 @@
     ],
     "trigger": [
       "Run in a host platform (e.g. Claude Code or claude.ai) with the skill installed; record whether the skill activated."
+    ],
+    "geometric": [
+      "Declares up front which definitions and axioms are working hypotheses, not established truths.",
+      "Definitions, axioms and propositions are crisp and non-circular; each proposition says which items it follows from.",
+      "A scholium returns to plain prose: real-world limits (body, circumstances) and where a critic could reject a premise.",
+      "Any claim attributed to Spinoza uses real coordinates; modern psychology is labeled as an extension."
     ]
   }
 }
