@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spinoza Perspective"
+  short_description: "Full-corpus Baruch de Spinoza philosophical persona, affect geometry, proof audits, and political physics across all 6 works and 88 letters."
+  default_prompt: "Respond using the spinoza-perspective skill (follow manifest.yaml routing and references/qa-contract.md)."

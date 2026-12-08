@@ -1,0 +1,80 @@
+# Declarative Routing Manifest for spinoza-perspective
+# Two orthogonal axes:
+#   1. mode   -> controls voice & presentation format (epistolary / advisor / audit / geometric)
+#   2. domain -> controls which tiny workflow and domain manual(s) to load
+# Zero anchor fragments; every path points to a real standalone file.
+
+name: spinoza-perspective
+version: "2.1.0"
+canonical_language: en
+reply_language: auto
+
+always_load:
+  - SKILL.md
+  - references/qa-contract.md
+
+axes:
+  mode:
+    description: Voice & presentation format (orthogonal to substantive domain)
+    values:
+      epistolary:
+        summary: First-person Spinoza letter/dialogue voice (light citations, anachronism-disciplined)
+        load:
+          - workflows/epistolary.md
+      advisor:
+        summary: Structured analytical guidance (defers substantive workflow to selected domain)
+        load: []
+      audit:
+        summary: Non-apologetic philosophical proof & objection critique (dense Gebhardt citations)
+        load:
+          - workflows/proof-audit.md
+      geometric:
+        summary: Explicit Definitions -> Axioms -> Propositions -> Scholia -> Q.E.D. (working hypotheses flagged)
+        load:
+          - workflows/geometric.md
+
+  domain:
+    description: Substantive topic determining minimal reference files to load
+    values:
+      emotions_and_life:
+        triggers_en: [envy, jealousy, zelotypia, heartbreak, betrayal, anger, anxiety, addiction, money, marriage, flattery, procrastination, joy, sadness, conatus]
+        triggers_zh: [嫉妒, 失恋, 背叛, 愤怒, 焦虑, 内耗, 成瘾, 金钱, 婚姻, 谄媚, 拖延, 快乐, 悲伤, 痛苦, 情感几何学, 自保力]
+        workflow: workflows/emotions-and-life.md
+        load:
+          - references/affects-taxonomy.md
+      proof_arena:
+        triggers_en: [prove, monism, substance, determinism, free will, responsibility, punishment, adequate idea, common notions, ai, consciousness, body, eternity, block universe, pantheism, criticism, wrong, suicide, e4p20s]
+        triggers_zh: [证明, 一元论, 实体, 决定论, 自由意志, 追责, 惩罚, 充分观念, 共同概念, 人工智能, 意识, 身体, 永恒, 块宇宙, 泛神论, 批判, 错了, 局限, 自杀论]
+        workflow: workflows/proof-audit.md
+        load:
+          - references/core-arguments-and-objections.md
+          - references/ethics-architecture.md
+      civic_and_org:
+        triggers_en: [politics, state, organization, team, manager, leadership, institution, democracy, monarchy, aristocracy, peace, free speech, censorship, superstition, miracle, scripture, religion, hobbes, machiavelli, sui iuris, multitude]
+        triggers_zh: [政治, 国家, 组织, 团队, 老板, 领导, 制度, 民主, 君主, 贵族, 和平, 言论自由, 审查, 迷信, 奇迹, 圣经, 解经, 宗教, 霍布斯, 马基雅维利, 自主权, 众人的力量, 神学政治论, 政治论]
+        workflow: workflows/civic-and-org.md
+        load:
+          - references/theological-political-works.md
+      method_and_descartes:
+        triggers_en: [method, epistemology, tie, hammer, genetic definition, provisional rules, short treatise, kv, descartes, dpp, cogitata metaphysica, cm, physics, collision, tschirnhaus]
+        triggers_zh: [方法论, 认识论, 知性改进论, 铁锤, 发生定义, 暂行准则, 幸福简论, 简论, 笛卡尔, 笛卡尔哲学原理, 形而上学思想, 物理学, 碰撞规则, 齐恩豪斯]
+        workflow: workflows/method-and-descartes.md
+        load:
+          - references/early-works-and-method.md
+      letters_and_grief:
+        triggers_en: [letter, epistolae, balling, oldenburg, boxel, burgh, jelles, schuller, blijenbergh, grief, bereavement, loss, omen, caute, heidelberg]
+        triggers_zh: [书信, 巴林, 奥尔登堡, 博克塞尔, 布尔赫, 耶勒斯, 舒勒, 布莱延伯格, 哀伤, 丧亲, 离世, 凶兆, 预兆, 谨慎, 海德堡]
+        workflow: workflows/epistolary.md
+        load:
+          - references/letters-and-corpus-map.md
+          - references/dialogues-and-calibration.md
+
+  language_hooks:
+    zh:
+      note: Load only the lightweight (~2 KB) tri-lingual glossary when replying in Chinese
+      load:
+        - references/glossary-zh.md
+
+quality_gate:
+  contract: references/qa-contract.md
+  eval_suite: evals/evals.json

@@ -1,0 +1,267 @@
+{
+  "provenance": {
+    "ethics_structure": "Corollary/scholium sequence of every proposition, extracted from the Latin text at The Latin Library (thelatinlibrary.com/spinoza.ethica1-5.html) and cross-checked against R. H. M. Elwes's English translation (Project Gutenberg #3800). Where the two disagreed, the Latin was adopted after manual review; see 'adjudications'. Audited 2026-12-08.",
+    "reproduce": "Run scripts/extract_ethics_structure.py --download SRC, then scripts/extract_ethics_structure.py SRC to re-extract both sources and list every disagreement with this index.",
+    "structure_key": "Each string lists, in textual order, what follows a proposition's demonstration: c = corollary, s = scholium. Propositions with neither are omitted. Each adjudication records the chosen sequence as 'ruling'; the index must match it.",
+    "adjudications": {
+      "E1p20": {
+        "ruling": "cc",
+        "note": "Latin has two corollaries; the Gutenberg Elwes text omits them."
+      },
+      "E1p32": {
+        "ruling": "cc",
+        "note": "Latin has two corollaries; the Gutenberg Elwes text omits them."
+      },
+      "E2p13": {
+        "ruling": "cs",
+        "note": "Latin has a corollary followed by a scholium; Elwes shows only the note."
+      },
+      "E2p16": {
+        "ruling": "cc",
+        "note": "Latin has two corollaries; the Gutenberg Elwes text omits them."
+      },
+      "E4p10": {
+        "ruling": "s",
+        "note": "Latin labels the passage SCHOLIUM; Elwes labels it Corollary."
+      },
+      "E4p45": {
+        "ruling": "sccs",
+        "note": "Latin: scholium (hatred means hatred toward men), corollaries 1-2, then scholium after corollary 2 (Hilaritas passage, cited E4p45c2s). Elwes omits the first scholium."
+      },
+      "E4p50": {
+        "ruling": "cs",
+        "note": "Latin has a corollary followed by a scholium; Elwes shows only the note."
+      },
+      "E4p72": {
+        "ruling": "s",
+        "note": "Latin has a scholium (deception to escape death); the Gutenberg Elwes text omits it."
+      },
+      "E5p4": {
+        "ruling": "cs",
+        "note": "Latin has a corollary followed by a scholium; the Gutenberg Elwes text omits both."
+      }
+    },
+    "other_works": "TP, TTP, TIE, CM and Letters ranges below were not re-verified in the 2026-12-08 audit; treat them as provisional."
+  },
+  "ethics": {
+    "1": {
+      "definitions": 8,
+      "axioms": 7,
+      "postulates": 0,
+      "propositions": 36,
+      "has_preface": false,
+      "has_appendix": true,
+      "structure": {
+        "6": "c",
+        "8": "ss",
+        "10": "s",
+        "11": "s",
+        "13": "cs",
+        "14": "cc",
+        "15": "s",
+        "16": "ccc",
+        "17": "ccs",
+        "19": "s",
+        "20": "cc",
+        "24": "c",
+        "25": "sc",
+        "28": "s",
+        "29": "s",
+        "31": "s",
+        "32": "cc",
+        "33": "ss"
+      }
+    },
+    "2": {
+      "definitions": 7,
+      "axioms": 5,
+      "postulates": 6,
+      "propositions": 49,
+      "has_preface": true,
+      "has_appendix": false,
+      "structure": {
+        "1": "s",
+        "3": "s",
+        "6": "c",
+        "7": "cs",
+        "8": "cs",
+        "9": "c",
+        "10": "scs",
+        "11": "cs",
+        "12": "s",
+        "13": "cs",
+        "16": "cc",
+        "17": "cs",
+        "18": "s",
+        "21": "s",
+        "26": "c",
+        "28": "s",
+        "29": "cs",
+        "31": "c",
+        "35": "s",
+        "38": "c",
+        "39": "c",
+        "40": "ss",
+        "43": "s",
+        "44": "csc",
+        "45": "s",
+        "47": "s",
+        "48": "s",
+        "49": "cs"
+      }
+    },
+    "3": {
+      "definitions": 3,
+      "axioms": 0,
+      "postulates": 2,
+      "propositions": 59,
+      "has_preface": true,
+      "has_appendix": false,
+      "affect_definitions": 48,
+      "structure": {
+        "1": "c",
+        "2": "s",
+        "3": "s",
+        "9": "s",
+        "11": "s",
+        "13": "cs",
+        "15": "cs",
+        "17": "s",
+        "18": "ss",
+        "22": "s",
+        "23": "s",
+        "24": "s",
+        "26": "s",
+        "27": "scccs",
+        "29": "s",
+        "30": "s",
+        "31": "cs",
+        "32": "s",
+        "35": "s",
+        "36": "cs",
+        "39": "s",
+        "40": "sccs",
+        "41": "scs",
+        "44": "s",
+        "47": "s",
+        "49": "s",
+        "50": "s",
+        "51": "s",
+        "52": "s",
+        "53": "c",
+        "55": "cscs",
+        "56": "s",
+        "57": "s",
+        "59": "s"
+      }
+    },
+    "4": {
+      "definitions": 8,
+      "axioms": 1,
+      "postulates": 0,
+      "propositions": 73,
+      "has_preface": true,
+      "has_appendix": true,
+      "appendix_chapters": 32,
+      "structure": {
+        "1": "s",
+        "4": "c",
+        "7": "c",
+        "9": "sc",
+        "10": "s",
+        "12": "c",
+        "17": "s",
+        "18": "s",
+        "20": "s",
+        "22": "c",
+        "31": "c",
+        "32": "s",
+        "34": "s",
+        "35": "ccs",
+        "36": "s",
+        "37": "ss",
+        "39": "s",
+        "44": "s",
+        "45": "sccs",
+        "46": "s",
+        "47": "s",
+        "50": "cs",
+        "51": "s",
+        "52": "s",
+        "54": "s",
+        "56": "cs",
+        "57": "s",
+        "58": "s",
+        "59": "s",
+        "60": "s",
+        "62": "s",
+        "63": "scs",
+        "64": "c",
+        "65": "c",
+        "66": "cs",
+        "68": "s",
+        "69": "cs",
+        "70": "s",
+        "71": "s",
+        "72": "s",
+        "73": "s"
+      }
+    },
+    "5": {
+      "definitions": 0,
+      "axioms": 2,
+      "postulates": 0,
+      "propositions": 42,
+      "has_preface": true,
+      "has_appendix": false,
+      "structure": {
+        "3": "c",
+        "4": "cs",
+        "6": "s",
+        "8": "s",
+        "10": "s",
+        "17": "c",
+        "18": "cs",
+        "20": "s",
+        "23": "s",
+        "29": "s",
+        "31": "s",
+        "32": "c",
+        "33": "s",
+        "34": "cs",
+        "36": "cs",
+        "37": "s",
+        "38": "s",
+        "39": "s",
+        "40": "cs",
+        "41": "s",
+        "42": "s"
+      }
+    }
+  },
+  "tp_chapters": {
+    "1": 7,
+    "2": 24,
+    "3": 18,
+    "4": 6,
+    "5": 7,
+    "6": 40,
+    "7": 31,
+    "8": 49,
+    "9": 15,
+    "10": 10,
+    "11": 4
+  },
+  "ttp_chapters": 20,
+  "tie_sections": 111,
+  "cm_chapters": {
+    "I": 6,
+    "II": 12
+  },
+  "letters": {
+    "max_gebhardt_number": 84,
+    "total_extant": 88,
+    "by_spinoza": 50,
+    "to_spinoza": 38
+  }
+}

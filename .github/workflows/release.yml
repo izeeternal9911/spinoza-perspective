@@ -1,0 +1,35 @@
+name: Build & Publish Skill Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify skill before release
+        run: |
+          python3 -m unittest discover -s scripts -p "test_*.py"
+          python3 scripts/verify_skill.py
+
+      - name: Package clean runtime ZIP
+        run: python3 scripts/package_zip.py -o dist/spinoza-perspective.zip
+
+      - name: Create GitHub Release with ZIP asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/spinoza-perspective.zip
+          generate_release_notes: true
