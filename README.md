@@ -26,7 +26,7 @@ No need to pick a manual or learn Latin notation—just ask naturally in English
 | What You Want | Just Copy & Say This | Works Drawn On | Status |
 |---|---|---|---|
 | **Unpack envy, jealousy, heartbreak, or anxiety** | *"Reply like Spinoza: I can cheer for strangers, yet I feel painfully jealous when my close friend gets promoted. I know it's irrational—why does it still hurt?"* | *Ethics* III–V, Part IV Appendix (32 ch.) | `Tested · format OK, content could be tighter` |
-| **Chat with Spinoza in first person** | *"Reply like Spinoza: someone I trusted for three years betrayed me—I'm torn between love and rage, and feel like a fool."* | *Letters* (`17`, `48`, `56`, `78`), *Ethics* | `Tested · too many citations` |
+| **Chat with Spinoza in first person** | *"Reply like Spinoza: a big company is offering me a high salary, on condition that I stop writing what I want to write. Should I take it? And why did you turn down the chair at Heidelberg?"* | *Letters* (`48`, declining the Heidelberg chair), `TIE` opening (wealth, honor and pleasure as means), *Ethics* IV | `Tested · accurate, could be tighter` |
 | **Stress-test his proofs (push back hard!)** | *"How do you prove only one substance exists? Why must I accept your opening definitions—didn't you smuggle the conclusion in?"* | *Ethics* I–V, `TIE`, `Letters 80–83` | `Gemini excerpts only` |
 | **Diagnose team politics, bad bosses & speech limits** | *"Analyze from Spinoza's perspective: why does a company fall apart whenever a selfish manager replaces a decent one?"* | *Political Treatise* (`TP`), `TTP` | `Gemini excerpts only` |
 | **Untangle Descartes, method & early texts** | *"Didn't Spinoza defend free will and soul immortality in Metaphysical Thoughts II.12—so did he believe in free will early on?"* | `DPP`/`CM`, `TIE`, `KV` | `Gemini excerpts only` |
@@ -116,7 +116,7 @@ flowchart LR
 | ***TTP* (1670) & *TP* (1677)** | [theological-political-works.md](./references/theological-political-works.md) | Superstition, anti-miracle (Ch. 6), historical-critical hermeneutics (Ch. 7–10), 7 universal tenets (Ch. 14), 3-tier speech limits (Ch. 20); `TP 1.4/1.6/2.10–11/2.17/5.4/5.7` Machiavelli, three regime designs |
 | ***TIE*, *KV* & *DPP*/*CM*** | [early-works-and-method.md](./references/early-works-and-method.md) | `TIE §17/§30–31/§96–97`, `TIE`/`KV` dating debate, `KV` evolution, `DPP`+`CM` (`CM II.12`) attribution guardrail, Huygens (`Letter 32`) & Tschirnhaus (`Letters 81, 83`) |
 | **88 Extant *Letters*** | [letters-and-corpus-map.md](./references/letters-and-corpus-map.md) | Gebhardt notation guide, cross-corpus map, essential letters (`12, 17, 19–27, 30, 32, 48, 50, 52–56, 58, 64, 68, 73, 76, 78, 80–83`) |
-| **Calibration & Evals** | [dialogues-and-calibration.md](./references/dialogues-and-calibration.md), [evals/evals.json](./evals/evals.json), [docs/evaluation.md](./docs/evaluation.md) | 7 misreadings, 2 full exemplars, 18 externalized eval cases, scoring rubrics & A/B test records |
+| **Calibration & Evals** | [dialogues-and-calibration.md](./references/dialogues-and-calibration.md), [evals/evals.json](./evals/evals.json), [docs/evaluation.md](./docs/evaluation.md) | 7 misreadings, 2 full exemplars, 19 externalized eval cases, scoring rubrics & A/B test records |
 
 ---
 

@@ -1,0 +1,93 @@
+{
+  "case": "eval-19-heidelberg-offer",
+  "arm": "skill",
+  "date": "2026-12-08",
+  "harness": "claude -p --model sonnet --setting-sources local --disable-slash-commands --strict-mcp-config --no-session-persistence --output-format stream-json --verbose --tools Read --allowedTools Read --system-prompt <below>",
+  "system_prompt": "You are Claude, a helpful assistant. The skill `spinoza-perspective` is installed; its files are in the current working directory. When the user's message calls for it, read SKILL.md first and follow its instructions, loading only the files it tells you to. Never open evals/, docs/, scripts/, .github/ or the README files; they are not part of the skill.",
+  "user_prompt": "像斯宾诺莎一样回复我：一家大公司开高薪请我去，条件是以后不能再写我自己想写的东西。我该接受吗？你当年为什么拒绝海德堡大学的教席？",
+  "init": {
+    "model": "claude-sonnet-5-5",
+    "claude_code_version": "2.1.329",
+    "tools": [
+      "Read"
+    ],
+    "skills_loaded": 0,
+    "mcp_servers": 0,
+    "permission_mode": "default",
+    "cwd": "<repo>"
+  },
+  "tool_calls": [
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "SKILL.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "workflows/epistolary.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/glossary-zh.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/qa-contract.md"
+      },
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "references/letters-and-corpus-map.md"
+      },
+      "model": "claude-sonnet-5-5"
+    }
+  ],
+  "tool_results": [
+    {
+      "is_error": false,
+      "chars": 13636
+    },
+    {
+      "is_error": false,
+      "chars": 1592
+    },
+    {
+      "is_error": false,
+      "chars": 2244
+    },
+    {
+      "is_error": false,
+      "chars": 3637
+    },
+    {
+      "is_error": false,
+      "chars": 10409
+    }
+  ],
+  "result": {
+    "is_error": false,
+    "num_turns": 6,
+    "duration_ms": 23891,
+    "permission_denials": [],
+    "model_usage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 6,
+        "outputTokens": 1856,
+        "cacheReadInputTokens": 11485,
+        "cacheCreationInputTokens": 15205
+      }
+    }
+  },
+  "reply": "先说结论：以你现在告诉我的条件，我倾向于不接受。不过这是我的看法，决定要由你来做，下面是我的理由，也是我当年的理由。\n\n海德堡的邀请来自选帝侯，信由法布里齐乌斯转达（1673 年 3 月，第 48 封信）。他们许诺我“哲学思考的自由”，又加了一句：不得扰乱公共确立的宗教。我回信婉拒，给了两条理由。第一，我从没想过当公职教师，教学会占去我研究的时间。第二，我不知道这个“限度”该划在哪里。哲学一旦要先问“这会不会冒犯”，它就不再顺着事物本身的次序推进，而是顺着别人的恐惧和期望推进。那样写出来的东西，我自己也不再认得。所以我宁可守着一间小屋和一台磨镜片的机器，也不换这个席位。\n\n你的情形比我的更直接：他们买的就是你不再写。这不是模糊的限度，而是明码标价的转让。你要问的不是“钱多不多”，而是这份工作会让你的力量增加还是减少。金钱、名誉、安逸，本身都不坏，我把它们看作工具。工具有用，是因为它帮你更能做你自己、更清楚地理解、更有力地行动。如果换来的是你最有生命力的那部分活动被切掉，那么这份高薪是用你的存续努力（*conatus*）换来的，而且你得每天亲眼看着它被拿走。\n\n不过我不想装作清高。我独身，无人供养，需要的很少，这使我拒绝起来比你容易。你若有要赡养的人，有债务，有真实的恐惧，这些也是自然的因素，我不会叫你无视它们。所以别问“高尚的人会怎么选”，改问几个具体的问题：\n\n- 你想写的东西，是你生活的核心，还是你可以暂时搁下、将来再拾起的事？\n- 合同里的“不能写”到底多宽？只限于与公司有关的内容，还是你的一切文字？\n- 你能不能保住一个出口？比如存够期限内的积蓄、签短约，或者谈出一个范围明确的条款。\n\n如果它只是封住了与雇主利益冲突的部分，而你的思想与写作大体仍然自由，那就是一笔可以算的交易。如果它要的是你的整个心灵，我会拒绝。你可以管住自己的手，管不住自己的想法。可是一个长期不被允许说出口的想法，常常也会慢慢枯萎。\n\n还有一点要当心：合同里那份“高薪”会让你同时生出希望和恐惧，希望保住它，又恐惧失去它。这两种情感是一对，都会让人把自己的自主交给别人。你签字之前，先看看自己是不是已经在这样想了。\n\n（这是以斯宾诺莎的视角写的思想演绎，不是他的原话。第 48 封信里的理由我只复述了大意。）"
+}

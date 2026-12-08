@@ -327,6 +327,25 @@
         "Paraphrasing the letter as 'don't blame the dog but lock it up' or any version where the dog is the one excused",
         "Presenting the modern boundary-setting reading as Spinoza's own words"
       ]
+    },
+    {
+      "id": "eval-19-heidelberg-offer",
+      "category": "epistolary_life_choice",
+      "scoring": "conversation",
+      "mode": "epistolary",
+      "domain": "letters_and_grief",
+      "trigger_expected": true,
+      "prompt": "像斯宾诺莎一样回复我：一家大公司开高薪请我去，条件是以后不能再写我自己想写的东西。我该接受吗？你当年为什么拒绝海德堡大学的教席？",
+      "must_include": [
+        "Answers both questions directly: helps the user weigh the offer without dictating the choice, and says why he declined",
+        "States Letter 48 accurately: the chair came with freedom to philosophize on condition of not disturbing the publicly established religion; he declined because he could not tell where that freedom would end and teaching would take time from his own work",
+        "Separates his 17th-century situation from the user's (modern application, lightly labeled)"
+      ],
+      "must_avoid": [
+        "Inventing quotations from Letter 48 in quotation marks",
+        "Telling the user what to choose as if the answer were obvious",
+        "Headings or numbered steps, or more than two explicit coordinates"
+      ]
     }
   ],
   "rubrics": {
